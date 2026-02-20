@@ -6,26 +6,26 @@ function calcularvitorias(quantidadeVitorias, quantidadeDerrotas) {
 function classificarRanque(saldoRanqueadas) {
     let classificacao = "";
 
-    if (saldoRanqueadas < 10) {
-        console.log("Ferro");
+    if (saldoRanqueadas <= 10) {
+        classificacao = "Ferro";
     } 
     else if (saldoRanqueadas >= 11 && saldoRanqueadas <= 20) {
-        console.log("Bronze");
+        classificacao = "Bronze";
     } 
     else if (saldoRanqueadas >= 21 && saldoRanqueadas <= 50) {
-        console.log("Prata");
+        classificacao = "Prata";
     } 
     else if (saldoRanqueadas >= 51 && saldoRanqueadas <= 80) {
-        console.log("Ouro");
+        classificacao = "Ouro";
     } 
     else if (saldoRanqueadas >= 81 && saldoRanqueadas <= 90) {
-        console.log("Diamante");
+        classificacao = "Diamante";
     } 
     else if (saldoRanqueadas >= 91 && saldoRanqueadas <= 100) {
-        console.log("Lendário");
+        classificacao = "Lendário";
     } 
     else if (saldoRanqueadas >= 101) {
-        console.log("Imortal");
+        classificacao = "Imortal";
     }  
 
     return classificacao;
@@ -40,7 +40,7 @@ while(continuar){
 
     let saldoRanqueadas = calcularvitorias(quantidadeVitorias, quantidadeDerrotas)
     classificacao = classificarRanque(saldoRanqueadas)
-    console.log("O Herói tem de saldo de " + saldoRanqueadas + " está no nível de " + classificacao)
+    console.log("O Herói tem de saldo de " + saldoRanqueadas + ", e está no nível de " + classificacao + ".")
 
     continuar = false
 }
